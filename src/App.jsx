@@ -51,7 +51,7 @@ function App() {
               <div className="orbiting-blob" aria-hidden="true" />
               <div>
                 <p className="meta-label">AI MUSIC ANALYZER</p>
-                <h1>버튼을 누르고 음악을 들려주세요</h1>
+                <h1>버튼을 누르고 음악을 들려주세요1111</h1>
                 <p className="meta-desc">30개 기준으로 곡의 성향과 활용처를 채점해 드릴게요.</p>
               </div>
             </div>
